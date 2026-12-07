@@ -1,0 +1,40 @@
+node1,node2,weight,confidence,evidence_type,weight_submitted,confidence_submitted,evidence_type_submitted
+Loneliness,Depression,3,A,Meta-analytic,3,A,Meta-analytic
+Loneliness,Anxiety,2,B,Longitudinal,2,B,Cross-sectional
+Narcissism,Lack of Empathy,1,A,Meta-analytic,3,A,Meta-analytic
+Narcissism,Egocentrism,3,C,Theoretical,3,A,Theoretical
+Narcissism,Selfishness,3,C,Theoretical,3,A,Theoretical
+Egocentrism,Selfishness,2,C,Theoretical,2,C,Theoretical
+Selfishness,Lack of Empathy,2,C,Theoretical,2,B,Cross-sectional
+Irritability,Anger,3,C,Cross-sectional,3,A,Cross-sectional
+Irritability,Impatience,3,B,Cross-sectional,3,A,Theoretical
+Anger,Aggression,3,A,Meta-analytic,2,A,Cross-sectional
+Impatience,Anger,2,C,Cross-sectional,2,B,Theoretical
+Low Self-Esteem,Jealousy,3,B,Cross-sectional,3,A,Longitudinal
+Insecurity,Jealousy,3,B,Cross-sectional,3,A,Longitudinal
+Low Self-Esteem,Envy,3,A,Longitudinal,3,A,Longitudinal
+Insecurity,Low Self-Esteem,2,A,Meta-analytic,3,B,Theoretical
+Envy,Jealousy,2,C,Theoretical,2,B,Theoretical
+Hopelessness,Helplessness,3,C,Theoretical,3,A,Theoretical
+Materialism,Hedonism,3,C,Cross-sectional,3,A,Longitudinal
+Materialism,Life Dissatisfaction,1,A,Meta-analytic,2,A,Meta-analytic
+Hedonism,Life Dissatisfaction,1,C,Theoretical,2,B,Longitudinal
+Loneliness,Hopelessness,3,B,Longitudinal,3,A,Longitudinal
+Loneliness,Helplessness,2,B,Longitudinal,2,B,Cross-sectional
+Hopelessness,Depression,3,A,Longitudinal,3,A,Longitudinal
+Hopelessness,Worthlessness,3,C,Theoretical,3,B,Cross-sectional
+Helplessness,Depression,2,B,Longitudinal,2,B,Longitudinal
+Irritability,Depression,2,A,Meta-analytic,3,A,Meta-analytic
+Irritability,Anxiety,2,A,Meta-analytic,3,A,Meta-analytic
+Loneliness,Irritability,2,B,Longitudinal,2,B,Cross-sectional
+Low Self-Esteem,Depression,3,A,Meta-analytic,3,A,Meta-analytic
+Worthlessness,Low Self-Esteem,3,C,Theoretical,3,A,Theoretical
+Loneliness,Low Self-Esteem,2,A,Longitudinal,2,B,Cross-sectional
+Loneliness,Life Dissatisfaction,2,B,Longitudinal,3,A,Longitudinal
+Narcissism,Aggression,2,A,Meta-analytic,2,B,Longitudinal
+Narcissism,Irritability,1,B,Cross-sectional,1,C,Theoretical
+Narcissism,Jealousy,1,C,Cross-sectional,1,C,Cross-sectional
+Narcissism,Materialism,2,B,Cross-sectional,2,B,Cross-sectional
+Jealousy,Anger,2,C,Cross-sectional,2,B,Cross-sectional
+Jealousy,Aggression,2,A,Meta-analytic,2,B,Cross-sectional
+Materialism,Low Self-Esteem,2,A,Meta-analytic,2,B,Cross-sectional

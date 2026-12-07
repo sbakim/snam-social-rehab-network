@@ -1,0 +1,22 @@
+node,theoretical_cluster,Louvain,Greedy modularity,Label propagation,Girvan-Newman,Theoretical clusters
+Depression,Depressive,3,0,0,0,2
+Anxiety,Depressive,1,1,0,0,2
+Loneliness,Depressive,3,0,0,0,2
+Worthlessness,Depressive,2,0,0,0,2
+Narcissism,Antagonistic,0,2,1,1,0
+Egocentrism,Antagonistic,0,2,1,1,0
+Selfishness,Antagonistic,0,2,1,1,0
+Lack of Empathy,Antagonistic,0,2,1,1,0
+Irritability,Emotional Dysregulation,1,1,0,0,3
+Impatience,Emotional Dysregulation,1,1,0,2,3
+Anger,Emotional Dysregulation,1,1,2,2,3
+Aggression,Emotional Dysregulation,1,1,2,2,3
+Low Self-Esteem,Insecurity,2,3,0,3,5
+Insecurity,Insecurity,2,3,2,3,5
+Jealousy,Insecurity,2,3,2,3,5
+Envy,Insecurity,2,3,2,3,5
+Hopelessness,Cognitive,3,0,0,0,1
+Helplessness,Cognitive,3,0,0,0,1
+Materialism,Hedonic,4,4,0,4,4
+Hedonism,Hedonic,4,4,0,4,4
+Life Dissatisfaction,Hedonic,4,4,0,4,4

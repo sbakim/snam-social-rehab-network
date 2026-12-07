@@ -1,0 +1,22 @@
+node,cluster
+Depression,Depressive
+Anxiety,Depressive
+Loneliness,Depressive
+Worthlessness,Depressive
+Narcissism,Antagonistic
+Egocentrism,Antagonistic
+Selfishness,Antagonistic
+Lack of Empathy,Antagonistic
+Irritability,Emotional Dysregulation
+Impatience,Emotional Dysregulation
+Anger,Emotional Dysregulation
+Aggression,Emotional Dysregulation
+Low Self-Esteem,Insecurity
+Insecurity,Insecurity
+Jealousy,Insecurity
+Envy,Insecurity
+Hopelessness,Cognitive
+Helplessness,Cognitive
+Materialism,Hedonic
+Hedonism,Hedonic
+Life Dissatisfaction,Hedonic

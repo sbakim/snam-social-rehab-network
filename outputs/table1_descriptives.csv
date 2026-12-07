@@ -1,0 +1,17 @@
+metric,value
+nodes,21.0
+edges,39.0
+density,0.18571428571428572
+average_degree,3.7142857142857144
+weighted_average_degree,8.476190476190476
+degree_min,2.0
+degree_max,7.0
+diameter,4.0
+average_path_length,2.3285714285714287
+average_local_clustering,0.5811791383219954
+degree_assortativity,-0.24106666666666607
+modularity_theoretical_clusters,0.3553844211589446
+triangles,15.0
+triangles_within_one_cluster,6.0
+triangles_spanning_two_clusters,8.0
+triangles_spanning_three_clusters,1.0

@@ -1,0 +1,5 @@
+coding,subnetwork,edges,isolated_nodes,isolated,top5_weighted_degree,top5_same_as_full,weighted_degree,betweenness,closeness,eigenvector,pagerank
+confidence,A+B,25,4,"Egocentrism, Hedonism, Selfishness, Worthlessness","Loneliness, Low Self-Esteem, Depression, Irritability, Jealousy",False,0.7735236685902724,0.8171769068900288,0.7947924900773393,0.8267144835312654,0.7355087879486198
+confidence,A only,14,6,"Egocentrism, Hedonism, Helplessness, Impatience, Selfishness, Worthlessness","Low Self-Esteem, Depression, Aggression, Loneliness, Irritability",False,0.675172306420845,0.7472060683651894,0.6791910093247725,0.660698889383139,0.6555441269885136
+confidence_submitted,A+B,36,0,,"Low Self-Esteem, Loneliness, Depression, Irritability, Jealousy",False,0.9617447725456049,0.9830985915492958,0.9951255948440508,0.9883116883116884,0.9558441558441559
+confidence_submitted,A only,20,0,,"Low Self-Esteem, Depression, Irritability, Hopelessness, Loneliness",False,0.9161553954360165,0.7012032120179365,0.7464245582857796,0.9090967485564111,0.8719949858994448

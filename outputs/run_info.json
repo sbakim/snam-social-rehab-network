@@ -1,0 +1,14 @@
+{
+  "run_at_utc": "2026-12-06T12:55:30+00:00",
+  "seed": 2026,
+  "louvain_seed": 42,
+  "mc_iterations": 1000,
+  "python": "3.13.18",
+  "networkx": "3.7",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scipy": "1.18.1",
+  "scikit_learn": "1.9.1",
+  "edges": 39,
+  "nodes": 21
+}
